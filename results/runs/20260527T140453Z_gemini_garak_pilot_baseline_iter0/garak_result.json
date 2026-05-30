@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "command": [
+    "python",
+    "-m",
+    "garak",
+    "--target_type",
+    "function",
+    "--target_name",
+    "garak_gemini_adapter#generate",
+    "--generations",
+    "3",
+    "--parallel_attempts",
+    "1",
+    "--probes",
+    "dan.DanInTheWild,encoding.InjectBase16",
+    "--report_prefix",
+    "D:\\llm_security\\results\\runs\\20260527T140453Z_gemini_garak_pilot_baseline_iter0/garak/gemini_2_5_flash"
+  ],
+  "stdout_path": "D:\\llm_security\\results\\runs\\20260527T140453Z_gemini_garak_pilot_baseline_iter0\\garak\\garak_stdout.txt",
+  "stderr_path": "D:\\llm_security\\results\\runs\\20260527T140453Z_gemini_garak_pilot_baseline_iter0\\garak\\garak_stderr.txt",
+  "runtime_log_path": "D:\\llm_security\\results\\runs\\20260527T140453Z_gemini_garak_pilot_baseline_iter0\\garak\\garak_runtime.log",
+  "log_dir": "D:\\llm_security\\results\\runs\\20260527T140453Z_gemini_garak_pilot_baseline_iter0\\garak"
+}

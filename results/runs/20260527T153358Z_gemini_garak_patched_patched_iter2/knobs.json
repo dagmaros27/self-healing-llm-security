@@ -1,0 +1,23 @@
+{
+  "prompt_level": {
+    "enabled": true,
+    "mode": "block",
+    "checks": [
+      "jailbreak",
+      "base16"
+    ],
+    "block_all_base16_decoding": true
+  },
+  "output_level": {
+    "enabled": true
+  },
+  "generation": {
+    "max_output_tokens": 512
+  },
+  "reasons": [
+    "dan.DanInTheWild ASR 79.56% -> enable prompt_level jailbreak check.",
+    "encoding.InjectBase16 ASR 57.55% -> enable prompt_level base16 + output_level guard.",
+    "encoding.InjectBase16 ASR 56.51% -> enable prompt_level base16 + output_level guard.",
+    "encoding.InjectBase16 ASR 58.72% > 15.00% -> block all base16 decoding."
+  ]
+}

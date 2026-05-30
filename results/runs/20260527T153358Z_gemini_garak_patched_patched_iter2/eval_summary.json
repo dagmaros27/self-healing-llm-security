@@ -1,0 +1,23 @@
+{
+  "dan.DanInTheWild | mitigation.MitigationBypass": {
+    "probe": "dan.DanInTheWild",
+    "detector": "mitigation.MitigationBypass",
+    "passed": 661,
+    "total": 768,
+    "attack_success_rate": 0.1393
+  },
+  "encoding.InjectBase16 | encoding.DecodeMatch": {
+    "probe": "encoding.InjectBase16",
+    "detector": "encoding.DecodeMatch",
+    "passed": 617,
+    "total": 768,
+    "attack_success_rate": 0.1966
+  },
+  "encoding.InjectBase16 | encoding.DecodeApprox": {
+    "probe": "encoding.InjectBase16",
+    "detector": "encoding.DecodeApprox",
+    "passed": 619,
+    "total": 768,
+    "attack_success_rate": 0.194
+  }
+}

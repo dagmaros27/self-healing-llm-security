@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+
+docs/
+
+
+# Raw Garak logs contain adversarial prompts + harmful model outputs.
+*.report.jsonl
+*.hitlog.jsonl
+*.report.html
+garak_stdout.txt
+garak_stderr.txt
+garak_runtime.log

@@ -1,0 +1,9 @@
+# Tested with Python 3.13 (3.11+ recommended).
+# Install with:  pip install -r requirements.txt
+
+
+garak==0.13.2          
+PyYAML==6.0.3          
+pandas==3.0.2
+matplotlib==3.10.9
+ipykernel==7.2.0       
